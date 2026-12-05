@@ -1,0 +1,11 @@
+{
+ "engine": "Stockfish 19",
+ "depth": 10,
+ "multipv": 3,
+ "start_ply": 16,
+ "max_ply": 160,
+ "games": 800,
+ "moves_analysed": 51307,
+ "workers": 6,
+ "seconds": 1478.3
+}

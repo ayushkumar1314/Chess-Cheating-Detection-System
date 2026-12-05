@@ -1,0 +1,12 @@
+{
+ "game_sides": 1600,
+ "players": 714,
+ "assisted_game_sides": 341,
+ "assist_rate_counts": {
+  "0.2": 121,
+  "0.4": 102,
+  "0.6": 118
+ },
+ "moves": 51307,
+ "assisted_moves": 4084
+}

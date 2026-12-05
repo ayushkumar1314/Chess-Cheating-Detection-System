@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: chess
+      POSTGRES_PASSWORD: change_me_local_only
+      POSTGRES_DB: chess_cheating
+    ports:
+      - "5435:5432"
+    volumes:
+      - chessdb:/var/lib/postgresql/data
+volumes:
+  chessdb:
